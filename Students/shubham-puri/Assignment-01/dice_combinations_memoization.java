@@ -7,6 +7,7 @@ public class dice_combinations_memoization {
 
     static long ways(int n) {
         if(n == 0) return 1;
+        
         if(memo[n] != -1) return memo[n];
         long total = 0;
 
@@ -21,6 +22,7 @@ public class dice_combinations_memoization {
 
     public static void main(String[] args) throws InterruptedException {
         Scanner sc = new Scanner(System.in);
+        
         final int n = sc.nextInt();
         memo = new long[n + 1];
 
@@ -29,6 +31,7 @@ public class dice_combinations_memoization {
        
         Thread t = new Thread(null, () -> result[0] = ways(n), "dp", 1L << 28);
         t.start();
+        
         t.join();
         System.out.println(result[0]);
     }
