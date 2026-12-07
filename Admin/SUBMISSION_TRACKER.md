@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 44
 - **Total assignments:** 4
-- **Total submitted assignments:** 139
+- **Total submitted assignments:** 140
 - **Total in-progress assignments:** 6
-- **Total pending assignments:** 31
-- **Overall submission percentage:** 79.0%
+- **Total pending assignments:** 30
+- **Overall submission percentage:** 79.5%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-12-05 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-12-05 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-12-05 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-05 |
 | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Anushka Jain | Anushka4n6 | Submitted<br>6/6 files<br>Completed: 2026-12-03 11:42:42+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-04 13:11:27+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-04 12:28:49+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-04 12:36:47+05:30 |
 | Devansh Ojha | ojhaholic | Submitted<br>6/6 files<br>Completed: 2026-11-30 23:40:58+05:30 | Submitted<br>8/8 files<br>Completed: 2026-11-30 23:41:55+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-30 23:42:40+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-05 16:59:22+05:30 |
 | Abhishek Singh | abhishe0510 | Submitted<br>6/6 files<br>Completed: 2026-12-05 15:40:11+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-05 15:40:11+05:30 | Late<br>4/4 files<br>Completed: 2026-12-06 08:31:11+05:30 | Late<br>4/4 files<br>Completed: 2026-12-06 08:31:11+05:30 |
-| Shubham Puri | — | Submitted<br>6/6 files<br>Completed: 2026-12-02 11:09:54+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-02 11:09:54+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-02 11:09:54+05:30 | Pending<br>0/4 files |
+| Shubham Puri | — | Submitted<br>6/6 files<br>Completed: 2026-12-02 11:09:54+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-02 11:09:54+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-02 11:09:54+05:30 | Late<br>4/4 files<br>Completed: 2026-12-07 21:26:31+05:30 |
 | Lavish | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Avishek Chaudhary | Avishekchaudhary01 | In progress<br>3/6 files<br>First file: 2026-12-01 22:27:07+05:30 | In progress<br>5/8 files<br>First file: 2026-12-03 10:19:32+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 |
 | Shikhar Katiyar | shikhar-katiyar | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
